@@ -1,2 +1,9 @@
 .claude/
+.DS_Store
+.env
+.env.*
+.idea/
+.netlify/
+.vscode/
 Thumbs.db
+*.log

@@ -3,391 +3,343 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Portfolio BTS SIO | Prénom BENINI</title>
+    <meta
+      name="description"
+      content="Portfolio d’Ivann Benini, étudiant en informatique à l’EPSI et à la recherche d’un stage en développement."
+    />
+    <meta name="theme-color" content="#0f1216" />
+    <meta property="og:title" content="Ivann Benini | Développeur informatique" />
+    <meta
+      property="og:description"
+      content="Projets, compétences et expériences en développement web, API, données et automatisation."
+    />
+    <meta property="og:type" content="website" />
+    <title>Ivann Benini | Développeur informatique</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script src="assets/js/script.js" defer></script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Aller au contenu</a>
+
     <header class="site-header">
-      <a class="logo" href="#top">BENINI<span>.</span></a>
-      <nav class="nav" id="main-nav">
-        <a href="#about">À propos</a>
+      <a class="logo" href="#top" aria-label="Retour en haut de la page">BENINI<span>.</span></a>
+      <nav class="nav" id="main-nav" aria-label="Navigation principale">
+        <a href="#about">Profil</a>
         <a href="#skills">Compétences</a>
+        <a href="#experience">Expérience</a>
         <a href="#projects">Projets</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="button ghost header-cta" href="#contact">Discutons</a>
-      <button class="burger" id="burger-btn" aria-label="Ouvrir le menu" aria-expanded="false">
+      <a class="button ghost header-cta" href="#contact">Me contacter</a>
+      <button
+        class="burger"
+        id="burger-btn"
+        type="button"
+        aria-label="Ouvrir le menu"
+        aria-controls="main-nav"
+        aria-expanded="false"
+      >
         <span></span>
         <span></span>
         <span></span>
       </button>
     </header>
 
-    <main id="top">
-      <section class="hero">
+    <main id="main-content">
+      <section class="hero" id="top">
         <div class="hero-top">
           <div class="hero-content" data-animate>
-            <span class="badge">BTS SIO • Option SLAM</span>
+            <span class="badge">Recherche de stage · Développement informatique</span>
             <h1>
-              Portfolio créatif
+              Ivann Benini
               <span>développeur</span>
-              &amp; technicien
+              informatique
             </h1>
             <p>
-              Je suis actuellement étudiant en BTS SIO au sein de l’EPSI Montpellier 
-              et je souhaite poursuivre mon parcours par un Bachelor en Intelligence Artificielle.
-              Je vous invite à parcourir mon portfolio afin de découvrir mes expériences, mes visions et mes objectifs autour des technologies 
-              et de l’intelligence artificielle.
+              Étudiant en Bachelor Sciences Informatiques et Numériques à l’EPSI Montpellier,
+              avec un BTS SIO préparé en parallèle, je développe des applications web et des
+              outils d’automatisation centrés sur des besoins concrets.
             </p>
             <div class="hero-actions">
-              <a class="button" href="#projects">Voir mes projets</a>
-              <a class="button ghost" href="cv.pdf" download>Télécharger mon CV</a>
-              <a class="button ghost" href="#contact">Me contacter</a>
+              <a class="button" href="#projects">Découvrir mes projets</a>
+              <a class="button ghost" href="#experience">Voir mon expérience</a>
             </div>
           </div>
+
           <div class="hero-photo" data-animate>
             <div class="photo-frame">
-              <img src="Photo%20CV.jpg" alt="Prénom BENINI" loading="lazy" decoding="async" />
+              <img
+                src="assets/images/ivann-benini.jpg"
+                alt="Portrait d’Ivann Benini"
+                width="768"
+                height="1024"
+                fetchpriority="high"
+                decoding="async"
+              />
             </div>
           </div>
         </div>
+
         <div class="hero-panel" data-animate>
-          <div class="panel-card">
-            <p class="panel-title">Focus actuel</p>
-            <h3>Optimisation des pipelines de données pour l’IA appliquée au commerce</h3>
+          <article class="panel-card">
+            <p class="panel-title">Expérience récente</p>
+            <h2>Développement Python, API et automatisation</h2>
             <p>
-              Je travaille actuellement sur la centralisation, la structuration et la validation
-              des données dans un contexte commercial, avec pour objectif d’unifier et fiabiliser
-              les données produits, coûts et marges afin d’améliorer la performance et l’efficacité
-              des systèmes d’intelligence artificielle dédiés à l’analyse commerciale.
+              Lors de mon stage chez IZIANET, j’ai développé des outils de nettoyage, de
+              croisement et de fiabilisation de données, ainsi qu’un module de géocodage
+              multi-API avec cache et mécanisme de repli automatique.
             </p>
-            <div class="panel-tags">
-              <span>PostgreSQL / MySQL</span>
+            <div class="panel-tags" aria-label="Technologies de l’expérience récente">
               <span>Python</span>
+              <span>API REST</span>
+              <span>Docker</span>
+              <span>Données</span>
             </div>
-          </div>
-          <div class="panel-card glass">
-            <p class="panel-title">Stack BTS SIO</p>
+          </article>
+
+          <article class="panel-card glass">
+            <p class="panel-title">Compétences principales</p>
             <ul class="stack-list">
               <li class="stack-item">
-                <h4>Développement web</h4>
-                <p>
-                  <strong>HTML, CSS, JavaScript</strong> – Création de sites web dynamiques et
-                  d’interfaces utilisateurs.
-                </p>
+                <h3>Développement</h3>
+                <p><strong>Python, PHP, JavaScript</strong> pour construire des services et applications web.</p>
               </li>
               <li class="stack-item">
-                <h4>Réseaux &amp; services</h4>
-                <p>
-                  <strong>Linux, VLAN</strong> – Mise en place et configuration d’environnements réseau
-                  et serveurs.
-                </p>
+                <h3>Données</h3>
+                <p><strong>SQL, MySQL, MongoDB</strong> pour structurer, interroger et fiabiliser les données.</p>
               </li>
               <li class="stack-item">
-                <h4>Base de données</h4>
-                <p>
-                  <strong>MySQL</strong> – Conception et gestion de bases de données relationnelles.
-                </p>
-              </li>
-              <li class="stack-item">
-                <h4>Gestion de projet &amp; support</h4>
-                <p>
-                  <strong>Analyse &amp; suivi</strong> – Analyse des besoins, suivi de projet et
-                  assistance aux utilisateurs.
-                </p>
+                <h3>Qualité</h3>
+                <p><strong>Git, Docker, Playwright</strong> pour versionner, déployer et tester les projets.</p>
               </li>
             </ul>
-          </div>
+          </article>
         </div>
-        <div class="hero-orb orb-1"></div>
-        <div class="hero-orb orb-2"></div>
+
+        <div class="hero-orb orb-1" aria-hidden="true"></div>
+        <div class="hero-orb orb-2" aria-hidden="true"></div>
       </section>
 
-      <section id="bts-sio" class="section bts" data-animate>
+      <section id="about" class="section" data-animate>
         <div class="section-title">
-          <h2>BTS SIO</h2>
-          <p>Deux options complémentaires, j’ai choisi la voie SLAM.</p>
+          <div>
+            <p class="eyebrow">Profil</p>
+            <h2>À propos</h2>
+          </div>
+          <p>Un profil orienté développement, données et résolution de problèmes.</p>
         </div>
+
         <div class="about-grid">
-          <div class="about-card">
-            <h3>Option SISR</h3>
+          <article class="about-card">
+            <p class="card-kicker">Formation</p>
+            <h3>Un parcours informatique complet</h3>
             <p>
-              Axée sur l’infrastructure : administration systèmes et réseaux, déploiement,
-              sécurisation des services, supervision et support aux utilisateurs.
+              Je suis en Bachelor Sciences Informatiques et Numériques à l’EPSI Montpellier
+              depuis 2025. Je prépare en parallèle le BTS SIO afin de consolider mes bases en
+              développement, systèmes, réseaux et gestion de projet.
             </p>
-          </div>
-          <div class="about-card highlight">
-            <h3>Option SLAM (choisie)</h3>
+          </article>
+
+          <article class="about-card">
+            <p class="card-kicker">Méthode</p>
+            <h3>Comprendre, construire, vérifier</h3>
             <p>
-              Orientée développement : analyse des besoins, conception d’applications, tests,
-              maintenance et évolution de solutions logicielles.
+              J’aime partir d’un besoin réel, structurer les données et livrer une solution
+              claire. Je porte une attention particulière à la fiabilité, à l’automatisation
+              des tâches répétitives et aux tests.
             </p>
-          </div>
+          </article>
+
+          <article class="about-card highlight">
+            <p class="card-kicker">Objectif</p>
+            <h3>Rejoindre une équipe de développement</h3>
+            <p>
+              Je recherche un stage en développement informatique pour contribuer à une
+              application utile, progresser au contact d’une équipe expérimentée et renforcer
+              mes compétences en backend, API et automatisation.
+            </p>
+          </article>
         </div>
       </section>
 
-      <section id="about" class="section about" data-animate>
+      <section id="skills" class="section" data-animate>
         <div class="section-title">
-          <h2>À propos</h2>
-          <p>Profil technique et créatif orienté résultats.</p>
+          <div>
+            <p class="eyebrow">Savoir-faire</p>
+            <h2>Compétences</h2>
+          </div>
+          <p>Les technologies que j’utilise dans mes projets et mes expériences.</p>
         </div>
-        <div class="about-grid">
-          <div class="about-card">
-            <h3>Qui je suis</h3>
-            <p>
-              Étudiant en BTS SIO, je suis passionné par l’informatique et particulièrement par la création de projets concrets. 
-              J’aime transformer un besoin client en solution claire, fiable et agréable à utiliser, en alliant rigueur technique, 
-              sens du détail et envie constante d’apprendre et d’innover.
-            </p>
-          </div>
-          <div class="about-card">
-            <h3>Ce que je recherche</h3>
-            <p>
-              Je suis à la recherche d’un stage ou d’une alternance dans les domaines du développement ou de l’administration des systèmes, 
-              avec l’objectif de participer activement à la conception et à la mise en place de projets concrets et utiles, 
-              tout en développant mes compétences techniques en environnement professionnel.
-            </p>
-          </div>
-          <div class="about-card highlight">
-            <h3>Valeur ajoutée</h3>
-            <p>
-              Autonomie, curiosité et créativité, avec un fort sens de l’observation et de l’attention aux détails. 
-              Capacité à communiquer avec les équipes métiers afin de concevoir et livrer rapidement des solutions efficaces et adaptées aux besoins réels.
-            </p>
-          </div>
-        </div>
-      </section>
 
-      <section id="skills" class="section skills" data-animate>
-        <div class="section-title">
-          <h2>Compétences</h2>
-          <p>Compétences techniques clés du BTS SIO.</p>
-        </div>
         <div class="skills-grid">
-          <div class="skills-card">
+          <article class="skills-card">
             <h3>Développement</h3>
-            <div class="skill-grid">
-              <div class="skill-item">
-                <img
-                  class="skill-icon"
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"
-                  alt="Logo HTML5"
-                  width="36"
-                  height="36"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span>HTML5</span>
-              </div>
-              <div class="skill-item">
-                <img
-                  class="skill-icon"
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"
-                  alt="Logo CSS3"
-                  width="36"
-                  height="36"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span>CSS3</span>
-              </div>
-              <div class="skill-item">
-                <img
-                  class="skill-icon"
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg"
-                  alt="Logo PHP"
-                  width="36"
-                  height="36"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span>PHP</span>
-              </div>
-            </div>
-          </div>
-          <div class="skills-card">
-            <h3>Systèmes &amp; Réseaux</h3>
-            <div class="skill-grid">
-              <div class="skill-item">
-                <img
-                  class="skill-icon"
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"
-                  alt="Logo Linux"
-                  width="36"
-                  height="36"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span>Linux</span>
-              </div>
-              <div class="skill-item">
-                <img
-                  class="skill-icon"
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg"
-                  alt="Logo Windows Server"
-                  width="36"
-                  height="36"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span>Windows Server</span>
-              </div>
-              <div class="skill-item">
-                <img
-                  class="skill-icon mono"
-                  src="https://cdn.jsdelivr.net/npm/@tabler/icons@2.47.0/icons/network.svg"
-                  alt="Logo DNS"
-                  width="36"
-                  height="36"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span>DNS</span>
-              </div>
-              <div class="skill-item">
-                <img
-                  class="skill-icon mono"
-                  src="https://cdn.jsdelivr.net/npm/@tabler/icons@2.47.0/icons/server.svg"
-                  alt="Logo DHCP"
-                  width="36"
-                  height="36"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span>DHCP</span>
-              </div>
-              <div class="skill-item">
-                <img
-                  class="skill-icon mono"
-                  src="https://cdn.jsdelivr.net/npm/@tabler/icons@2.47.0/icons/layers-subtract.svg"
-                  alt="Logo Virtualisation"
-                  width="36"
-                  height="36"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span>Virtualisation</span>
-              </div>
-            </div>
-          </div>
-          <div class="skills-card">
-            <h3>Données &amp; Outils</h3>
-            <div class="skill-grid">
-              <div class="skill-item">
-                <img
-                  class="skill-icon"
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"
-                  alt="Logo MySQL"
-                  width="36"
-                  height="36"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span>MySQL</span>
-              </div>
-              <div class="skill-item">
-                <img
-                  class="skill-icon"
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
-                  alt="Logo PostgreSQL"
-                  width="36"
-                  height="36"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span>PostgreSQL</span>
-              </div>
-              <div class="skill-item">
-                <img
-                  class="skill-icon"
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"
-                  alt="Logo Git"
-                  width="36"
-                  height="36"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span>Git</span>
-              </div>
-              <div class="skill-item">
-                <img
-                  class="skill-icon"
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/notion/notion-original.svg"
-                  alt="Logo Notion"
-                  width="36"
-                  height="36"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span>Notion</span>
-              </div>
-            </div>
-          </div>
+            <ul class="skills-list">
+              <li>Python</li>
+              <li>PHP</li>
+              <li>JavaScript</li>
+              <li>HTML5</li>
+              <li>CSS3</li>
+            </ul>
+          </article>
+
+          <article class="skills-card">
+            <h3>API &amp; données</h3>
+            <ul class="skills-list">
+              <li>API REST</li>
+              <li>SQL</li>
+              <li>MySQL</li>
+              <li>MongoDB</li>
+              <li>Géocodage</li>
+            </ul>
+          </article>
+
+          <article class="skills-card">
+            <h3>Tests &amp; livraison</h3>
+            <ul class="skills-list">
+              <li>Git</li>
+              <li>Docker</li>
+              <li>Playwright</li>
+              <li>Linux</li>
+              <li>SSH</li>
+            </ul>
+          </article>
+
+          <article class="skills-card">
+            <h3>Environnement web</h3>
+            <ul class="skills-list">
+              <li>TCP/IP</li>
+              <li>Drupal</li>
+              <li>Cybersécurité</li>
+              <li>Automatisation</li>
+              <li>Collecte de données</li>
+            </ul>
+          </article>
         </div>
       </section>
 
-<section id="timeline" class="section timeline" data-animate>
+      <section id="experience" class="section" data-animate>
         <div class="section-title">
-          <h2>Parcours</h2>
-          <p>Formation et expériences professionnelles.</p>
+          <div>
+            <p class="eyebrow">Parcours</p>
+            <h2>Expérience</h2>
+          </div>
+          <p>Des missions techniques et opérationnelles qui ont renforcé ma rigueur.</p>
         </div>
+
         <div class="timeline-list">
-          <div class="timeline-item">
-            <span class="timeline-year">2025 - 2026</span>
+          <article class="timeline-item">
+            <span class="timeline-year">Avr. – juin 2026</span>
             <div>
-              <h3>BTS SIO</h3>
-              <p>Formation en cours, option SLAM.</p>
+              <p class="card-kicker">IZIANET · Toulouse</p>
+              <h3>Stagiaire en développement informatique et automatisation</h3>
+              <ul>
+                <li>Développement de solutions Python et API pour nettoyer, croiser et fiabiliser des données.</li>
+                <li>Conception d’un module de géocodage multi-API ayant permis de traiter 718 établissements.</li>
+                <li>Automatisation de la collecte ayant contribué à identifier près de 900 contacts qualifiés.</li>
+              </ul>
             </div>
-          </div>
-          <div class="timeline-item">
-            <span class="timeline-year">2025 - 2026</span>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-year">Juil. – août 2025</span>
             <div>
-              <h3>Bachelor en Sciences Informatiques et Numériques - 1re année</h3>
-              <p>Parcours en cours orienté développement, data et solutions innovantes.</p>
+              <p class="card-kicker">Saint-Gobain · Abidjan</p>
+              <h3>Stagiaire en logistique et gestion des flux</h3>
+              <p>
+                Suivi des flux, contrôle des informations et développement de compétences en
+                organisation, priorisation et fiabilité des données.
+              </p>
             </div>
-          </div>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-year">Depuis 2025</span>
+            <div>
+              <p class="card-kicker">EPSI · Montpellier</p>
+              <h3>Bachelor Sciences Informatiques et Numériques</h3>
+              <p>BTS SIO préparé en parallèle, avec un parcours orienté développement informatique.</p>
+            </div>
+          </article>
         </div>
       </section>
 
-      <section id="projects" class="section projects" data-animate>
+      <section id="projects" class="section" data-animate>
         <div class="section-title">
-          <h2>Projets</h2>
-          <p>Workshop documenté dans un rapport PDF.</p>
+          <div>
+            <p class="eyebrow">Réalisations</p>
+            <h2>Projets</h2>
+          </div>
+          <p>Des projets centrés sur le web, les API et l’automatisation.</p>
         </div>
+
         <div class="project-grid">
+          <article class="project-card featured">
+            <div class="project-header">
+              <span class="chip">Application web</span>
+              <span class="chip ghost">Mai – juin 2026</span>
+            </div>
+            <h3>Tresso · SaaS de facturation électronique</h3>
+            <p>
+              Développement d’un MVP SaaS multi-utilisateur avec gestion de factures,
+              intégration d’API, authentification OAuth2, chiffrement de données et tests automatisés.
+            </p>
+            <div class="project-tags" aria-label="Technologies utilisées pour Tresso">
+              <span>PHP</span>
+              <span>API REST</span>
+              <span>SQL</span>
+              <span>Docker</span>
+              <span>Playwright</span>
+            </div>
+          </article>
+
           <article class="project-card">
             <div class="project-header">
-              <span class="chip">Workshop</span>
-              <span class="chip ghost">PDF</span>
+              <span class="chip">Automatisation</span>
+              <span class="chip ghost">Stage</span>
             </div>
-            <h3>Rapport de workshop</h3>
+            <h3>Module de géocodage multi-API</h3>
             <p>
-              Workshop B1 : conception d’une machine de Rube Goldberg créant une réaction en chaîne
-              autour d’une bille, avec structure physique, pièces 3D et pilotage IoT.
+              Conception d’un outil avec autocomplétion, cache, mécanisme de repli automatique
+              entre plusieurs API et récupération de coordonnées GPS pour fiabiliser les données.
             </p>
+            <div class="project-tags" aria-label="Technologies du module de géocodage">
+              <span>Python</span>
+              <span>API</span>
+              <span>Docker</span>
+              <span>Traitement de données</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <span class="chip">Portfolio</span>
+              <span class="chip ghost">Open source</span>
+            </div>
+            <h3>Portfolio personnel</h3>
             <p>
-              <strong>Mon rôle :</strong> idée de la rampe de propulsion, renfort de la structure
-              (parois en polystyrène, stabilité de l’ascenseur et de la spirale) et optimisation
-              finale du script IoT avec l’installation des premiers composants.
+              Conception d’un site statique responsive pour présenter mon parcours, mes
+              compétences et mes projets, avec une attention portée à l’accessibilité et aux performances.
             </p>
-            <div class="project-tags">
-              <span>ESP8266</span>
-              <span>Fusion 360</span>
-              <span>Impression 3D</span>
-              <span>IoT</span>
+            <div class="project-tags" aria-label="Technologies du portfolio">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Netlify</span>
             </div>
             <a
-              class="button ghost"
-              href="Workshop2025-26-B1g6-dossier.pdf"
+              class="text-link"
+              href="https://github.com/Ivannbenini/portfolio-benini"
               target="_blank"
-              rel="noreferrer"
-              >Accéder au rapport</a
+              rel="noopener noreferrer"
+              >Voir le code sur GitHub <span aria-hidden="true">↗</span></a
             >
           </article>
         </div>
@@ -395,39 +347,48 @@
 
       <section id="contact" class="section contact" data-animate>
         <div class="section-title">
-          <h2>Contact</h2>
-          <p>Disponible pour stage, alternance ou mission freelance.</p>
+          <div>
+            <p class="eyebrow">Échangeons</p>
+            <h2>Contact</h2>
+          </div>
+          <p>Je recherche actuellement un stage en développement informatique.</p>
         </div>
+
         <div class="contact-grid">
-          <div class="contact-card">
-            <h3>Discutons de votre besoin</h3>
+          <article class="contact-card">
+            <h3>Une opportunité de stage ?</h3>
             <p>
-              Je réponds rapidement pour tout projet web ou application. Contactez-moi directement
-              par email.
+              Je serais heureux d’échanger sur vos projets, votre équipe et les missions auxquelles
+              je pourrais contribuer.
             </p>
             <div class="contact-actions">
-              <a class="button" href="mailto:ivannbenini5@gmail.com">Envoyer un email</a>
+              <a class="button" href="mailto:ivannbenini5@gmail.com">M’envoyer un email</a>
             </div>
-          </div>
-          <div class="contact-card glass">
+          </article>
+
+          <article class="contact-card glass">
             <h3>Informations</h3>
             <ul>
-              <li>Email : ivannbenini5@gmail.com</li>
-              <li>Téléphone : 06 50 16 02 68</li>
-              <li>Localisation : Montpellier</li>
+              <li>Basé à Montpellier</li>
+              <li>Formation à l’EPSI</li>
+              <li>Orientation développement, API et automatisation</li>
             </ul>
             <div class="contact-actions">
-              <a class="button ghost" href="cv.pdf" download>Télécharger le CV</a>
+              <a
+                class="button ghost"
+                href="https://github.com/Ivannbenini"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Voir mon GitHub</a
+              >
             </div>
-          </div>
+          </article>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <p>© 2024 Prénom BENINI — Portfolio BTS SIO</p>
+      <p>© <span id="current-year">2026</span> Ivann Benini · Portfolio développeur</p>
     </footer>
-
-    <script src="script.js"></script>
   </body>
 </html>
